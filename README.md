@@ -15,7 +15,7 @@ A hands-on defensive security lab demonstrating local network reconnaissance, fi
 ### 1. Active Host Discovery (`nmap -sn`)
 - **Objective:** Enumerate active devices on the local subnet (`192.168.1.0/24`) without intrusive port scanning.
 - **Result:** Identified active hosts and verified low-latency local reachability.
-- ##!<img width="541" height="355" alt="host_discovery" src="https://github.com/user-attachments/assets/22c68dce-e5a5-4d1a-ae2c-970a8a100c7a" />
+- <img width="541" height="355" alt="host_discovery" src="https://github.com/user-attachments/assets/22c68dce-e5a5-4d1a-ae2c-970a8a100c7a" />
 
 
 ### 2. Firewall & Port State Analysis (`nmap -sV -T4`)
